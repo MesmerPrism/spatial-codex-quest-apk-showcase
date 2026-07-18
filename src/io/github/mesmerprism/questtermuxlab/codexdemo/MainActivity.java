@@ -8,7 +8,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 
 public final class MainActivity extends Activity {
-    private static final String TITLE = "Built by Codex on Quest";
+    private static final String TITLE = "Codex + Git APK Showcase";
     private static final int BACKGROUND = Color.rgb(30, 36, 50);
 
     @Override
@@ -28,7 +28,7 @@ public final class MainActivity extends Activity {
         title.setGravity(Gravity.CENTER);
 
         TextView subtitle = new TextView(this);
-        subtitle.setText("Pulled from GitHub → compiled on Quest");
+        subtitle.setText("Codex edit → Git push → APK on Quest");
         subtitle.setTextColor(Color.rgb(174, 214, 255));
         subtitle.setTextSize(20.0f);
         subtitle.setGravity(Gravity.CENTER);
