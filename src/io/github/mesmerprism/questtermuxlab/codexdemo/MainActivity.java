@@ -28,7 +28,7 @@ public final class MainActivity extends Activity {
         title.setGravity(Gravity.CENTER);
 
         TextView subtitle = new TextView(this);
-        subtitle.setText("Source → Git → APK → Quest");
+        subtitle.setText("Pulled from GitHub → compiled on Quest");
         subtitle.setTextColor(Color.rgb(174, 214, 255));
         subtitle.setTextSize(20.0f);
         subtitle.setGravity(Gravity.CENTER);
@@ -39,4 +39,3 @@ public final class MainActivity extends Activity {
         setContentView(root);
     }
 }
-
